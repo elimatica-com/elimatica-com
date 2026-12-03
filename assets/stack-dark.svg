@@ -1,1 +1,81 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" font-family="Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif"><style>@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><rect x=".5" y=".5" width="1199" height="359" rx="18" fill="#0A1747" stroke="#223A82"/><text x="40" y="61" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="17" letter-spacing="1.5" fill="#8D9AC4">VIRTUALIZACIÓN</text><rect x="380" y="34" width="161" height="42" rx="21" fill="#102057" stroke="#00A399" stroke-opacity=".6"/><circle cx="402" cy="55" r="4.5" fill="#00A399"/><text x="416" y="62" font-size="21" font-weight="600" fill="#FFFFFF">Proxmox</text><rect x="555" y="34" width="145" height="42" rx="21" fill="#102057" stroke="#00A399" stroke-opacity=".6"/><circle cx="577" cy="55" r="4.5" fill="#00A399"/><text x="591" y="62" font-size="21" font-weight="600" fill="#FFFFFF">VMware</text><line x1="40" x2="1160" y1="86" y2="86" stroke="#223A82" stroke-opacity=".6"/><text x="40" y="125" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="17" letter-spacing="1.5" fill="#8D9AC4">SISTEMAS</text><rect x="380" y="98" width="130" height="42" rx="21" fill="#102057" stroke="#00A399" stroke-opacity=".6"/><circle cx="402" cy="119" r="4.5" fill="#00A399"/><text x="416" y="126" font-size="21" font-weight="600" fill="#FFFFFF">Linux</text><rect x="524" y="98" width="269" height="42" rx="21" fill="#102057" stroke="#00A399" stroke-opacity=".6"/><circle cx="546" cy="119" r="4.5" fill="#00A399"/><text x="560" y="126" font-size="21" font-weight="600" fill="#FFFFFF">Windows Server</text><line x1="40" x2="1160" y1="150" y2="150" stroke="#223A82" stroke-opacity=".6"/><text x="40" y="189" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="17" letter-spacing="1.5" fill="#8D9AC4">NUBE Y CONTENEDORES</text><rect x="380" y="162" width="99" height="42" rx="21" fill="#102057" stroke="#00A399" stroke-opacity=".6"/><circle cx="402" cy="183" r="4.5" fill="#00A399"/><text x="416" y="190" font-size="21" font-weight="600" fill="#FFFFFF">AWS</text><rect x="493" y="162" width="207" height="42" rx="21" fill="#102057" stroke="#00A399" stroke-opacity=".6"/><circle cx="515" cy="183" r="4.5" fill="#00A399"/><text x="529" y="190" font-size="21" font-weight="600" fill="#FFFFFF">Kubernetes</text><rect x="714" y="162" width="145" height="42" rx="21" fill="#102057" stroke="#00A399" stroke-opacity=".6"/><circle cx="736" cy="183" r="4.5" fill="#00A399"/><text x="750" y="190" font-size="21" font-weight="600" fill="#FFFFFF">Docker</text><line x1="40" x2="1160" y1="214" y2="214" stroke="#223A82" stroke-opacity=".6"/><text x="40" y="253" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="17" letter-spacing="1.5" fill="#8D9AC4">AUTOMATIZACIÓN</text><rect x="380" y="226" width="192" height="42" rx="21" fill="#102057" stroke="#00A399" stroke-opacity=".6"/><circle cx="402" cy="247" r="4.5" fill="#00A399"/><text x="416" y="254" font-size="21" font-weight="600" fill="#FFFFFF">Terraform</text><rect x="586" y="226" width="161" height="42" rx="21" fill="#102057" stroke="#00A399" stroke-opacity=".6"/><circle cx="608" cy="247" r="4.5" fill="#00A399"/><text x="622" y="254" font-size="21" font-weight="600" fill="#FFFFFF">Ansible</text><rect x="761" y="226" width="114" height="42" rx="21" fill="#102057" stroke="#00A399" stroke-opacity=".6"/><circle cx="783" cy="247" r="4.5" fill="#00A399"/><text x="797" y="254" font-size="21" font-weight="600" fill="#FFFFFF">Bash</text><line x1="40" x2="1160" y1="278" y2="278" stroke="#223A82" stroke-opacity=".6"/><text x="40" y="317" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="17" letter-spacing="1.5" fill="#8D9AC4">ALMACENAMIENTO</text><rect x="380" y="290" width="440" height="42" rx="21" fill="#102057" stroke="#00A399" stroke-opacity=".6"/><circle cx="402" cy="311" r="4.5" fill="#00A399"/><text x="416" y="318" font-size="21" font-weight="600" fill="#FFFFFF">TrueNAS · partner oficial</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 424" width="1200" height="424" role="img" font-family="Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif">
+  <style>@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+  <rect x=".5" y=".5" width="1199" height="423" rx="18" fill="#0A1747" stroke="#223A82"/>
+  <text x="40" y="61" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="17" letter-spacing="1.5" fill="#8D9AC4">VIRTUALIZACIÓN</text>
+  <rect x="380" y="34" width="147" height="42" rx="21" fill="#102057" stroke="#00A399" stroke-opacity=".6"/>
+  <circle cx="402" cy="55" r="4.5" fill="#00A399"/>
+  <text x="416" y="62" font-size="21" font-weight="600" fill="#FFFFFF">Proxmox</text>
+  <rect x="541" y="34" width="139" height="42" rx="21" fill="#102057" stroke="#00A399" stroke-opacity=".6"/>
+  <circle cx="563" cy="55" r="4.5" fill="#00A399"/>
+  <text x="577" y="62" font-size="21" font-weight="600" fill="#FFFFFF">VMware</text>
+  <rect x="694" y="34" width="172" height="42" rx="21" fill="#102057" stroke="#00A399" stroke-opacity=".6"/>
+  <circle cx="716" cy="55" r="4.5" fill="#00A399"/>
+  <text x="730" y="62" font-size="21" font-weight="600" fill="#FFFFFF">OpenStack</text>
+  <rect x="880" y="34" width="138" height="42" rx="21" fill="#102057" stroke="#00A399" stroke-opacity=".6"/>
+  <circle cx="902" cy="55" r="4.5" fill="#00A399"/>
+  <text x="916" y="62" font-size="21" font-weight="600" fill="#FFFFFF">Hyper-V</text>
+  <rect x="1032" y="34" width="97" height="42" rx="21" fill="#102057" stroke="#00A399" stroke-opacity=".6"/>
+  <circle cx="1054" cy="55" r="4.5" fill="#00A399"/>
+  <text x="1068" y="62" font-size="21" font-weight="600" fill="#FFFFFF">KVM</text>
+  <line x1="40" x2="1160" y1="86" y2="86" stroke="#223A82" stroke-opacity=".6"/>
+  <text x="40" y="125" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="17" letter-spacing="1.5" fill="#8D9AC4">NUBE Y CONTENEDORES</text>
+  <rect x="380" y="98" width="97" height="42" rx="21" fill="#102057" stroke="#00A399" stroke-opacity=".6"/>
+  <circle cx="402" cy="119" r="4.5" fill="#00A399"/>
+  <text x="416" y="126" font-size="21" font-weight="600" fill="#FFFFFF">AWS</text>
+  <rect x="491" y="98" width="112" height="42" rx="21" fill="#102057" stroke="#00A399" stroke-opacity=".6"/>
+  <circle cx="513" cy="119" r="4.5" fill="#00A399"/>
+  <text x="527" y="126" font-size="21" font-weight="600" fill="#FFFFFF">Azure</text>
+  <rect x="617" y="98" width="180" height="42" rx="21" fill="#102057" stroke="#00A399" stroke-opacity=".6"/>
+  <circle cx="639" cy="119" r="4.5" fill="#00A399"/>
+  <text x="653" y="126" font-size="21" font-weight="600" fill="#FFFFFF">Kubernetes</text>
+  <rect x="811" y="98" width="126" height="42" rx="21" fill="#102057" stroke="#00A399" stroke-opacity=".6"/>
+  <circle cx="833" cy="119" r="4.5" fill="#00A399"/>
+  <text x="847" y="126" font-size="21" font-weight="600" fill="#FFFFFF">Docker</text>
+  <line x1="40" x2="1160" y1="150" y2="150" stroke="#223A82" stroke-opacity=".6"/>
+  <text x="40" y="189" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="17" letter-spacing="1.5" fill="#8D9AC4">ALMACENAMIENTO</text>
+  <rect x="380" y="162" width="334" height="42" rx="21" fill="#102057" stroke="#00A399" stroke-opacity=".6"/>
+  <circle cx="402" cy="183" r="4.5" fill="#00A399"/>
+  <text x="416" y="190" font-size="21" font-weight="600" fill="#FFFFFF">TrueNAS · partner oficial</text>
+  <rect x="728" y="162" width="103" height="42" rx="21" fill="#102057" stroke="#00A399" stroke-opacity=".6"/>
+  <circle cx="750" cy="183" r="4.5" fill="#00A399"/>
+  <text x="764" y="190" font-size="21" font-weight="600" fill="#FFFFFF">Ceph</text>
+  <line x1="40" x2="1160" y1="214" y2="214" stroke="#223A82" stroke-opacity=".6"/>
+  <text x="40" y="253" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="17" letter-spacing="1.5" fill="#8D9AC4">AUTOMATIZACIÓN</text>
+  <rect x="380" y="226" width="160" height="42" rx="21" fill="#102057" stroke="#00A399" stroke-opacity=".6"/>
+  <circle cx="402" cy="247" r="4.5" fill="#00A399"/>
+  <text x="416" y="254" font-size="21" font-weight="600" fill="#FFFFFF">Terraform</text>
+  <rect x="554" y="226" width="131" height="42" rx="21" fill="#102057" stroke="#00A399" stroke-opacity=".6"/>
+  <circle cx="576" cy="247" r="4.5" fill="#00A399"/>
+  <text x="590" y="254" font-size="21" font-weight="600" fill="#FFFFFF">Ansible</text>
+  <line x1="40" x2="1160" y1="278" y2="278" stroke="#223A82" stroke-opacity=".6"/>
+  <text x="40" y="317" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="17" letter-spacing="1.5" fill="#8D9AC4">MONITORIZACIÓN</text>
+  <rect x="380" y="290" width="186" height="42" rx="21" fill="#102057" stroke="#00A399" stroke-opacity=".6"/>
+  <circle cx="402" cy="311" r="4.5" fill="#00A399"/>
+  <text x="416" y="318" font-size="21" font-weight="600" fill="#FFFFFF">Prometheus</text>
+  <rect x="580" y="290" width="138" height="42" rx="21" fill="#102057" stroke="#00A399" stroke-opacity=".6"/>
+  <circle cx="602" cy="311" r="4.5" fill="#00A399"/>
+  <text x="616" y="318" font-size="21" font-weight="600" fill="#FFFFFF">Grafana</text>
+  <rect x="732" y="290" width="92" height="42" rx="21" fill="#102057" stroke="#00A399" stroke-opacity=".6"/>
+  <circle cx="754" cy="311" r="4.5" fill="#00A399"/>
+  <text x="768" y="318" font-size="21" font-weight="600" fill="#FFFFFF">Loki</text>
+  <rect x="838" y="290" width="124" height="42" rx="21" fill="#102057" stroke="#00A399" stroke-opacity=".6"/>
+  <circle cx="860" cy="311" r="4.5" fill="#00A399"/>
+  <text x="874" y="318" font-size="21" font-weight="600" fill="#FFFFFF">Zabbix</text>
+  <line x1="40" x2="1160" y1="342" y2="342" stroke="#223A82" stroke-opacity=".6"/>
+  <text x="40" y="381" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="17" letter-spacing="1.5" fill="#8D9AC4">DATOS Y SERVICIOS</text>
+  <rect x="380" y="354" width="182" height="42" rx="21" fill="#102057" stroke="#00A399" stroke-opacity=".6"/>
+  <circle cx="402" cy="375" r="4.5" fill="#00A399"/>
+  <text x="416" y="382" font-size="21" font-weight="600" fill="#FFFFFF">PostgreSQL</text>
+  <rect x="576" y="354" width="124" height="42" rx="21" fill="#102057" stroke="#00A399" stroke-opacity=".6"/>
+  <circle cx="598" cy="375" r="4.5" fill="#00A399"/>
+  <text x="612" y="382" font-size="21" font-weight="600" fill="#FFFFFF">MySQL</text>
+  <rect x="714" y="354" width="109" height="42" rx="21" fill="#102057" stroke="#00A399" stroke-opacity=".6"/>
+  <circle cx="736" cy="375" r="4.5" fill="#00A399"/>
+  <text x="750" y="382" font-size="21" font-weight="600" fill="#FFFFFF">Redis</text>
+  <rect x="837" y="354" width="145" height="42" rx="21" fill="#102057" stroke="#00A399" stroke-opacity=".6"/>
+  <circle cx="859" cy="375" r="4.5" fill="#00A399"/>
+  <text x="873" y="382" font-size="21" font-weight="600" fill="#FFFFFF">HAProxy</text>
+  <rect x="996" y="354" width="163" height="42" rx="21" fill="#102057" stroke="#00A399" stroke-opacity=".6"/>
+  <circle cx="1018" cy="375" r="4.5" fill="#00A399"/>
+  <text x="1032" y="382" font-size="21" font-weight="600" fill="#FFFFFF">Nextcloud</text>
+</svg>

@@ -45,7 +45,7 @@ Si lo necesitas, con guardia 24/7 para incidencias críticas. Algunos trabajos r
 
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" alt="Proxmox, VMware, Linux, Windows Server, AWS, Kubernetes, Docker, Terraform, Ansible, Bash y TrueNAS (partner oficial)" width="888"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" alt="VIRTUALIZACIÓN: Proxmox, VMware, OpenStack, Hyper-V, KVM. NUBE Y CONTENEDORES: AWS, Azure, Kubernetes, Docker. ALMACENAMIENTO: TrueNAS · partner oficial, Ceph. AUTOMATIZACIÓN: Terraform, Ansible. MONITORIZACIÓN: Prometheus, Grafana, Loki, Zabbix. DATOS Y SERVICIOS: PostgreSQL, MySQL, Redis, HAProxy, Nextcloud." width="888"></picture>
 
 </div>
 
