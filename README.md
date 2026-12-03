@@ -8,12 +8,12 @@
 
 <p align="center">
 Administramos la infraestructura IT de empresas desde Euskadi.<br>
-Más de 15 años y un equipo propio de ingenieros.
+Más de 15 años y un equipo propio.
 </p>
 
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cifras-dark.svg"><img src="assets/cifras-light.svg" alt="Más de 15 años de oficio, equipo propio de ingenieros, guardia 24/7 si la necesitas, desde Euskadi" width="888"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cifras-dark.svg"><img src="assets/cifras-light.svg" alt="Más de 15 años de oficio, equipo propio con el que hablas directamente, guardia 24/7 si la necesitas, menos de 15 minutos en intervenir" width="888"></picture>
 
 </div>
 
@@ -45,7 +45,7 @@ Si lo necesitas, con guardia 24/7 para incidencias críticas. Algunos trabajos r
 
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" alt="VIRTUALIZACIÓN: Proxmox, VMware, OpenStack, Hyper-V, KVM. NUBE Y CONTENEDORES: AWS, Azure, Kubernetes, Docker. ALMACENAMIENTO: TrueNAS · partner oficial, Ceph. AUTOMATIZACIÓN: Terraform, Ansible. MONITORIZACIÓN: Prometheus, Grafana, Loki, Zabbix. DATOS Y SERVICIOS: PostgreSQL, MySQL, Redis, HAProxy, Nextcloud." width="888"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" alt="VIRTUALIZACIÓN: Proxmox, VMware, OpenStack, Hyper-V, KVM. NUBE Y CONTENEDORES: AWS, Azure, Kubernetes, Docker. ALMACENAMIENTO: TrueNAS · partner oficial, Ceph, ZFS, MinIO. COPIAS DE SEGURIDAD: Proxmox Backup Server, Veeam, Restic. AUTOMATIZACIÓN: Terraform, Ansible. MONITORIZACIÓN: Prometheus, Grafana, Loki, Zabbix. BASES DE DATOS: PostgreSQL, MySQL/MariaDB, Redis. REDES Y SEGURIDAD: HAProxy, Nginx, WireGuard, OPNsense." width="888"></picture>
 
 </div>
 

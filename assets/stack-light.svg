@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 424" width="1200" height="424" role="img" font-family="Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 552" width="1200" height="552" role="img" font-family="Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif">
   <style>@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
-  <rect x=".5" y=".5" width="1199" height="423" rx="18" fill="#FFFFFF" stroke="#D5D9E3"/>
+  <rect x=".5" y=".5" width="1199" height="551" rx="18" fill="#FFFFFF" stroke="#D5D9E3"/>
   <text x="40" y="61" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="17" letter-spacing="1.5" fill="#5B6470">VIRTUALIZACIÓN</text>
   <rect x="380" y="34" width="147" height="42" rx="21" fill="#F2F8F8" stroke="#00A399" stroke-opacity=".6"/>
   <circle cx="402" cy="55" r="4.5" fill="#00A399"/>
@@ -39,43 +39,68 @@
   <rect x="728" y="162" width="103" height="42" rx="21" fill="#F2F8F8" stroke="#00A399" stroke-opacity=".6"/>
   <circle cx="750" cy="183" r="4.5" fill="#00A399"/>
   <text x="764" y="190" font-size="21" font-weight="600" fill="#000E41">Ceph</text>
+  <rect x="845" y="162" width="88" height="42" rx="21" fill="#F2F8F8" stroke="#00A399" stroke-opacity=".6"/>
+  <circle cx="867" cy="183" r="4.5" fill="#00A399"/>
+  <text x="881" y="190" font-size="21" font-weight="600" fill="#000E41">ZFS</text>
+  <rect x="947" y="162" width="112" height="42" rx="21" fill="#F2F8F8" stroke="#00A399" stroke-opacity=".6"/>
+  <circle cx="969" cy="183" r="4.5" fill="#00A399"/>
+  <text x="983" y="190" font-size="21" font-weight="600" fill="#000E41">MinIO</text>
   <line x1="40" x2="1160" y1="214" y2="214" stroke="#D5D9E3" stroke-opacity=".6"/>
-  <text x="40" y="253" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="17" letter-spacing="1.5" fill="#5B6470">AUTOMATIZACIÓN</text>
-  <rect x="380" y="226" width="160" height="42" rx="21" fill="#F2F8F8" stroke="#00A399" stroke-opacity=".6"/>
+  <text x="40" y="253" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="17" letter-spacing="1.5" fill="#5B6470">COPIAS DE SEGURIDAD</text>
+  <rect x="380" y="226" width="326" height="42" rx="21" fill="#F2F8F8" stroke="#00A399" stroke-opacity=".6"/>
   <circle cx="402" cy="247" r="4.5" fill="#00A399"/>
-  <text x="416" y="254" font-size="21" font-weight="600" fill="#000E41">Terraform</text>
-  <rect x="554" y="226" width="131" height="42" rx="21" fill="#F2F8F8" stroke="#00A399" stroke-opacity=".6"/>
-  <circle cx="576" cy="247" r="4.5" fill="#00A399"/>
-  <text x="590" y="254" font-size="21" font-weight="600" fill="#000E41">Ansible</text>
+  <text x="416" y="254" font-size="21" font-weight="600" fill="#000E41">Proxmox Backup Server</text>
+  <rect x="720" y="226" width="123" height="42" rx="21" fill="#F2F8F8" stroke="#00A399" stroke-opacity=".6"/>
+  <circle cx="742" cy="247" r="4.5" fill="#00A399"/>
+  <text x="756" y="254" font-size="21" font-weight="600" fill="#000E41">Veeam</text>
+  <rect x="857" y="226" width="116" height="42" rx="21" fill="#F2F8F8" stroke="#00A399" stroke-opacity=".6"/>
+  <circle cx="879" cy="247" r="4.5" fill="#00A399"/>
+  <text x="893" y="254" font-size="21" font-weight="600" fill="#000E41">Restic</text>
   <line x1="40" x2="1160" y1="278" y2="278" stroke="#D5D9E3" stroke-opacity=".6"/>
-  <text x="40" y="317" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="17" letter-spacing="1.5" fill="#5B6470">MONITORIZACIÓN</text>
-  <rect x="380" y="290" width="186" height="42" rx="21" fill="#F2F8F8" stroke="#00A399" stroke-opacity=".6"/>
+  <text x="40" y="317" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="17" letter-spacing="1.5" fill="#5B6470">AUTOMATIZACIÓN</text>
+  <rect x="380" y="290" width="160" height="42" rx="21" fill="#F2F8F8" stroke="#00A399" stroke-opacity=".6"/>
   <circle cx="402" cy="311" r="4.5" fill="#00A399"/>
-  <text x="416" y="318" font-size="21" font-weight="600" fill="#000E41">Prometheus</text>
-  <rect x="580" y="290" width="138" height="42" rx="21" fill="#F2F8F8" stroke="#00A399" stroke-opacity=".6"/>
-  <circle cx="602" cy="311" r="4.5" fill="#00A399"/>
-  <text x="616" y="318" font-size="21" font-weight="600" fill="#000E41">Grafana</text>
-  <rect x="732" y="290" width="92" height="42" rx="21" fill="#F2F8F8" stroke="#00A399" stroke-opacity=".6"/>
-  <circle cx="754" cy="311" r="4.5" fill="#00A399"/>
-  <text x="768" y="318" font-size="21" font-weight="600" fill="#000E41">Loki</text>
-  <rect x="838" y="290" width="124" height="42" rx="21" fill="#F2F8F8" stroke="#00A399" stroke-opacity=".6"/>
-  <circle cx="860" cy="311" r="4.5" fill="#00A399"/>
-  <text x="874" y="318" font-size="21" font-weight="600" fill="#000E41">Zabbix</text>
+  <text x="416" y="318" font-size="21" font-weight="600" fill="#000E41">Terraform</text>
+  <rect x="554" y="290" width="131" height="42" rx="21" fill="#F2F8F8" stroke="#00A399" stroke-opacity=".6"/>
+  <circle cx="576" cy="311" r="4.5" fill="#00A399"/>
+  <text x="590" y="318" font-size="21" font-weight="600" fill="#000E41">Ansible</text>
   <line x1="40" x2="1160" y1="342" y2="342" stroke="#D5D9E3" stroke-opacity=".6"/>
-  <text x="40" y="381" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="17" letter-spacing="1.5" fill="#5B6470">DATOS Y SERVICIOS</text>
-  <rect x="380" y="354" width="182" height="42" rx="21" fill="#F2F8F8" stroke="#00A399" stroke-opacity=".6"/>
+  <text x="40" y="381" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="17" letter-spacing="1.5" fill="#5B6470">MONITORIZACIÓN</text>
+  <rect x="380" y="354" width="186" height="42" rx="21" fill="#F2F8F8" stroke="#00A399" stroke-opacity=".6"/>
   <circle cx="402" cy="375" r="4.5" fill="#00A399"/>
-  <text x="416" y="382" font-size="21" font-weight="600" fill="#000E41">PostgreSQL</text>
-  <rect x="576" y="354" width="124" height="42" rx="21" fill="#F2F8F8" stroke="#00A399" stroke-opacity=".6"/>
-  <circle cx="598" cy="375" r="4.5" fill="#00A399"/>
-  <text x="612" y="382" font-size="21" font-weight="600" fill="#000E41">MySQL</text>
-  <rect x="714" y="354" width="109" height="42" rx="21" fill="#F2F8F8" stroke="#00A399" stroke-opacity=".6"/>
-  <circle cx="736" cy="375" r="4.5" fill="#00A399"/>
-  <text x="750" y="382" font-size="21" font-weight="600" fill="#000E41">Redis</text>
-  <rect x="837" y="354" width="145" height="42" rx="21" fill="#F2F8F8" stroke="#00A399" stroke-opacity=".6"/>
-  <circle cx="859" cy="375" r="4.5" fill="#00A399"/>
-  <text x="873" y="382" font-size="21" font-weight="600" fill="#000E41">HAProxy</text>
-  <rect x="996" y="354" width="163" height="42" rx="21" fill="#F2F8F8" stroke="#00A399" stroke-opacity=".6"/>
-  <circle cx="1018" cy="375" r="4.5" fill="#00A399"/>
-  <text x="1032" y="382" font-size="21" font-weight="600" fill="#000E41">Nextcloud</text>
+  <text x="416" y="382" font-size="21" font-weight="600" fill="#000E41">Prometheus</text>
+  <rect x="580" y="354" width="138" height="42" rx="21" fill="#F2F8F8" stroke="#00A399" stroke-opacity=".6"/>
+  <circle cx="602" cy="375" r="4.5" fill="#00A399"/>
+  <text x="616" y="382" font-size="21" font-weight="600" fill="#000E41">Grafana</text>
+  <rect x="732" y="354" width="92" height="42" rx="21" fill="#F2F8F8" stroke="#00A399" stroke-opacity=".6"/>
+  <circle cx="754" cy="375" r="4.5" fill="#00A399"/>
+  <text x="768" y="382" font-size="21" font-weight="600" fill="#000E41">Loki</text>
+  <rect x="838" y="354" width="124" height="42" rx="21" fill="#F2F8F8" stroke="#00A399" stroke-opacity=".6"/>
+  <circle cx="860" cy="375" r="4.5" fill="#00A399"/>
+  <text x="874" y="382" font-size="21" font-weight="600" fill="#000E41">Zabbix</text>
+  <line x1="40" x2="1160" y1="406" y2="406" stroke="#D5D9E3" stroke-opacity=".6"/>
+  <text x="40" y="445" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="17" letter-spacing="1.5" fill="#5B6470">BASES DE DATOS</text>
+  <rect x="380" y="418" width="182" height="42" rx="21" fill="#F2F8F8" stroke="#00A399" stroke-opacity=".6"/>
+  <circle cx="402" cy="439" r="4.5" fill="#00A399"/>
+  <text x="416" y="446" font-size="21" font-weight="600" fill="#000E41">PostgreSQL</text>
+  <rect x="576" y="418" width="232" height="42" rx="21" fill="#F2F8F8" stroke="#00A399" stroke-opacity=".6"/>
+  <circle cx="598" cy="439" r="4.5" fill="#00A399"/>
+  <text x="612" y="446" font-size="21" font-weight="600" fill="#000E41">MySQL/MariaDB</text>
+  <rect x="822" y="418" width="109" height="42" rx="21" fill="#F2F8F8" stroke="#00A399" stroke-opacity=".6"/>
+  <circle cx="844" cy="439" r="4.5" fill="#00A399"/>
+  <text x="858" y="446" font-size="21" font-weight="600" fill="#000E41">Redis</text>
+  <line x1="40" x2="1160" y1="470" y2="470" stroke="#D5D9E3" stroke-opacity=".6"/>
+  <text x="40" y="509" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="17" letter-spacing="1.5" fill="#5B6470">REDES Y SEGURIDAD</text>
+  <rect x="380" y="482" width="145" height="42" rx="21" fill="#F2F8F8" stroke="#00A399" stroke-opacity=".6"/>
+  <circle cx="402" cy="503" r="4.5" fill="#00A399"/>
+  <text x="416" y="510" font-size="21" font-weight="600" fill="#000E41">HAProxy</text>
+  <rect x="539" y="482" width="112" height="42" rx="21" fill="#F2F8F8" stroke="#00A399" stroke-opacity=".6"/>
+  <circle cx="561" cy="503" r="4.5" fill="#00A399"/>
+  <text x="575" y="510" font-size="21" font-weight="600" fill="#000E41">Nginx</text>
+  <rect x="665" y="482" width="170" height="42" rx="21" fill="#F2F8F8" stroke="#00A399" stroke-opacity=".6"/>
+  <circle cx="687" cy="503" r="4.5" fill="#00A399"/>
+  <text x="701" y="510" font-size="21" font-weight="600" fill="#000E41">WireGuard</text>
+  <rect x="849" y="482" width="163" height="42" rx="21" fill="#F2F8F8" stroke="#00A399" stroke-opacity=".6"/>
+  <circle cx="871" cy="503" r="4.5" fill="#00A399"/>
+  <text x="885" y="510" font-size="21" font-weight="600" fill="#000E41">OPNsense</text>
 </svg>
