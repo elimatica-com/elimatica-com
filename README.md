@@ -1,60 +1,68 @@
 <div align="center">
 
-<img src="logo.png" width="120" alt="Logo de Elimática">
-
-# Elimática
-
-**Tus servidores funcionando, tus copias comprobadas y tus incidencias atendidas antes de que te enteres.**
-
-Administramos la infraestructura IT de empresas desde Euskadi. Más de 15 años y un equipo propio de ingenieros.
-
-[![Web](https://img.shields.io/badge/elimatica.com-00A399?style=for-the-badge&logo=googlechrome&logoColor=white)](https://elimatica.com)
-[![Diagnóstico gratuito](https://img.shields.io/badge/Diagn%C3%B3stico_gratuito-000E41?style=for-the-badge)](https://elimatica.com/contacto/)
-[![Correo](https://img.shields.io/badge/soporte@elimatica.com-00A399?style=for-the-badge)](mailto:soporte@elimatica.com)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/elimatica)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/elimatica_com/)
-[![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://twitter.com/Elimatica_com)
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" alt="Elimática. Tus servidores funcionando, tus copias comprobadas y tus incidencias atendidas antes de que te enteres." width="888"></picture>
 
 </div>
 
----
-
-## 🧰 Con qué trabajamos
+<br>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,aws,kubernetes,docker,terraform,ansible,bash" alt="Linux, AWS, Kubernetes, Docker, Terraform, Ansible y Bash">
+Administramos la infraestructura IT de empresas desde Euskadi.<br>
+Más de 15 años y un equipo propio de ingenieros.
 </p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white" alt="Proxmox">
-  <img src="https://img.shields.io/badge/TrueNAS_partner-0095D5?style=for-the-badge&logo=truenas&logoColor=white" alt="Partner oficial de TrueNAS">
-  <img src="https://img.shields.io/badge/VMware-607078?style=for-the-badge&logo=vmware&logoColor=white" alt="VMware">
-  <img src="https://img.shields.io/badge/Windows_Server-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Windows Server">
-</p>
-
-## 🚀 Qué hacemos
-
-| | |
-|---|---|
-| 🖥️ **[Administración de servidores](https://elimatica.com/servicios/administracion-servidores/)**<br>Linux y Windows al día, seguros y rápidos. | ☁️ **[Cloud y AWS](https://elimatica.com/servicios/cloud-aws/)**<br>Diseño, migración y operación, con la factura bajo control. |
-| ⚙️ **[DevOps y automatización](https://elimatica.com/servicios/devops/)**<br>CI/CD e infraestructura como código. | 📈 **[Monitorización](https://elimatica.com/servicios/monitorizacion-observabilidad/)**<br>Métricas, logs y alertas para ver el fallo antes que tus clientes. |
-| 💾 **[Copias de seguridad](https://elimatica.com/servicios/copias-seguridad-empresas/)**<br>Copias verificadas y planes de recuperación con tiempos pactados. | 🧩 **Soluciones a medida**<br>De VMware a Proxmox, nube privada, VPN, correo de empresa y gestor de contraseñas. |
-
-## 🔁 Cómo trabajamos
-
-```mermaid
-flowchart LR
-    A["🔍 Diagnóstico gratuito<br>solo lectura, sin compromiso"] --> B["🗺️ Plan<br>qué, en qué orden y por qué"]
-    B --> C["🛠️ Implementación<br>en ventanas pactadas, con marcha atrás"]
-    C --> D["📡 Gestión diaria<br>vigilancia y mejora continua"]
-    D -.-> B
-```
-
-Si lo necesitas, con guardia 24/7 para incidencias críticas. Algunos trabajos reales, en los [casos](https://elimatica.com/casos/).
 
 <div align="center">
 
-**¿Hablamos?** Escríbenos a [soporte@elimatica.com](mailto:soporte@elimatica.com) o pide tu diagnóstico en [elimatica.com/contacto](https://elimatica.com/contacto/).
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cifras-dark.svg"><img src="assets/cifras-light.svg" alt="Más de 15 años de oficio, equipo propio de ingenieros, guardia 24/7 si la necesitas, desde Euskadi" width="888"></picture>
+
+</div>
+
+<p align="center"><img src="assets/divider.svg" alt="" width="888"></p>
+
+## Qué hacemos
+
+<table align="center">
+<tr><td width="50%" align="center"><a href="https://elimatica.com/servicios/administracion-servidores/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-administracion-servidores-dark.svg"><img src="assets/card-administracion-servidores-light.svg" alt="Administración de servidores. Linux y Windows al día, seguros y rápidos." width="440"></picture></a></td><td width="50%" align="center"><a href="https://elimatica.com/servicios/cloud-aws/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-cloud-aws-dark.svg"><img src="assets/card-cloud-aws-light.svg" alt="Cloud y AWS. Diseño, migración y operación, con la factura bajo control." width="440"></picture></a></td></tr>
+<tr><td width="50%" align="center"><a href="https://elimatica.com/servicios/devops/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-devops-dark.svg"><img src="assets/card-devops-light.svg" alt="DevOps y automatización. CI/CD e infraestructura como código." width="440"></picture></a></td><td width="50%" align="center"><a href="https://elimatica.com/servicios/monitorizacion-observabilidad/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-monitorizacion-dark.svg"><img src="assets/card-monitorizacion-light.svg" alt="Monitorización. Métricas, logs y alertas para ver el fallo antes que tus clientes." width="440"></picture></a></td></tr>
+<tr><td width="50%" align="center"><a href="https://elimatica.com/servicios/copias-seguridad-empresas/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-copias-dark.svg"><img src="assets/card-copias-light.svg" alt="Copias de seguridad. Copias verificadas y planes de recuperación con tiempos pactados." width="440"></picture></a></td><td width="50%" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-a-medida-dark.svg"><img src="assets/card-a-medida-light.svg" alt="Soluciones a medida. De VMware a Proxmox, nube privada, VPN, correo y gestor de contraseñas." width="440"></picture></td></tr>
+</table>
+
+<p align="center"><img src="assets/divider.svg" alt="" width="888"></p>
+
+## Cómo trabajamos
+
+<div align="center">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/metodo-dark.svg"><img src="assets/metodo-light.svg" alt="Cuatro pasos: diagnóstico gratuito de solo lectura, plan, implementación en ventanas pactadas con marcha atrás y gestión diaria con mejora continua" width="888"></picture>
+
+</div>
+
+Si lo necesitas, con guardia 24/7 para incidencias críticas. Algunos trabajos reales, en los [casos](https://elimatica.com/casos/).
+
+<p align="center"><img src="assets/divider.svg" alt="" width="888"></p>
+
+## Con qué trabajamos
+
+<div align="center">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" alt="Proxmox, VMware, Linux, Windows Server, AWS, Kubernetes, Docker, Terraform, Ansible, Bash y TrueNAS (partner oficial)" width="888"></picture>
+
+</div>
+
+<p align="center"><img src="assets/divider.svg" alt="" width="888"></p>
+
+<div align="center">
+
+<a href="https://elimatica.com/contacto/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg"><img src="assets/footer-light.svg" alt="¿Hablamos? Cuéntanos qué tienes y te decimos qué vemos, sin compromiso." width="888"></picture></a>
+
+<br>
+
+<a href="https://elimatica.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-web-dark.svg"><img src="assets/btn-web-light.svg" alt="Web: elimatica.com" width="200"></picture></a>
+<a href="https://elimatica.com/contacto/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-diagnostico-dark.svg"><img src="assets/btn-diagnostico-light.svg" alt="Diagnóstico gratuito" width="240"></picture></a>
+<a href="mailto:soporte@elimatica.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-correo-dark.svg"><img src="assets/btn-correo-light.svg" alt="Correo: soporte@elimatica.com" width="266"></picture></a>
+
+<br>
+
+[LinkedIn](https://www.linkedin.com/company/elimatica) · [Instagram](https://www.instagram.com/elimatica_com/) · [X](https://twitter.com/Elimatica_com)
 
 </div>
